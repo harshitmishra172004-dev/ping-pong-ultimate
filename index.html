@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEON PONG | Ultimate Arcade Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+
+        <div id="ui-layer">
+            <div id="hud">
+                <div class="score-container">
+                    <span id="player-score">0</span>
+                    <span class="divider">:</span>
+                    <span id="ai-score">0</span>
+                </div>
+            </div>
+
+            <div id="overlay" class="visible">
+                <div class="glass-panel">
+                    <h1>NEON PONG</h1>
+                    <p>Defeat the AI in a high-speed cyber battle.</p>
+                    <button id="start-btn">START MISSION</button>
+                    <div class="controls-hint">
+                        <span>Move: Mouse / Touch</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="game-over" class="hidden">
+                <div class="glass-panel">
+                    <h2 id="result-text">MISSION FAILED</h2>
+                    <p id="final-score">Score: 0</p>
+                    <button id="restart-btn">RETRY</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+
+</html>
